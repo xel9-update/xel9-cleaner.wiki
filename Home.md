@@ -18,7 +18,7 @@ XEL9 Cleaner (XEL9-C) is a PC cleanup app for Windows, macOS and Linux. It finds
 - **Your files stay yours:** documents and photos are never selected for you. Large and duplicate files go to the Trash, and startup items are only turned off.
 - **Browsers stay safe:** passwords, saved sign-ins and sessions are not touched, and you can list sites to stay signed in to.
 - **Everything stays on your computer:** there is no usage tracking. The app connects to the internet only when you check for updates (off by default).
-- **Light on old PCs:** scans use few resources, and on a hard disk they use one thread so the PC stays usable.
+- **Light on old PCs:** scans use few resources, and on a Windows hard disk they use one thread so the PC stays usable.
 - **No ads, no upsell:** both a desktop app (GUI) and a command-line tool (CLI) are included, and the CLI can do everything the app does.
 
 What changed in each release: [Release notes](https://github.com/xel9-update/xel9-cleaner/releases)
